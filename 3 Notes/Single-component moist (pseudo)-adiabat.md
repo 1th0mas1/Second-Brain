@@ -8,7 +8,7 @@ Class:
 Topics:
   - Moist thermodynamics
 ---
-up: [[Atmospheres and Oceans.base]]
+[[Atmospheres and Oceans.base]]
 
 # Single-component moist (pseudo)-adiabat
 

@@ -51,6 +51,6 @@ $$
 $$
 \frac{d\ln T}{d\ln p_{d}} = \frac{R_{d}+\frac{L}{T}q_{\text{sat}}}{c_{p,d}+q_{\text{sat}}\left( c_{p,c} - \frac{L}{T}+ \frac{L^{2}}{R_{c}T^{2}} \right) }
 $$
-- see that if $q_{\text{sat}}\to{} 0{}$ this reduces to dry adiabat [[[Adiabatic Processes and Black Body Radiation]]] as expected
+- see that if $q_{\text{sat}}\to{} 0{}$ this reduces to dry adiabat ([[Adiabatic Processes and Black Body Radiation]] )as expected
 
 # Related

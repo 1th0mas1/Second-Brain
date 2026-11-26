@@ -11,7 +11,9 @@
     "left_ribbon",
     "dashboard-fix",
     "dashboard-widgets",
-    "admonition-col2-col3-flex"
+    "admonition-col2-col3-flex",
+    "trackers",
+    "blue-headings"
   ],
   "interfaceFontFamily": "Overpass",
   "textFontFamily": "Overpass",

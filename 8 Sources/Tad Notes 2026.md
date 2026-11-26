@@ -35,6 +35,17 @@ Read: false
 
 [[Day8.pdf]]
 
+[[Day9.pdf]]
+
+[[Day10.pdf]]
+
+[[Day11.pdf]]
+
+[[Day12.pdf]]
+
+[[Day13.pdf]]
+
+[[Day14.pdf]]
 
 
 # Related

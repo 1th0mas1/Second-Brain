@@ -1,15 +1,8 @@
 ---
-Mood:
-Energy:
-Stress:
-Productivity:
-Exercise:
-Socialising:
-Reading:
-Yoga:
-Meditation:
-Reset:
+type: diary
 ---
+
+<!-- morning-brief -->
 
 > [!success] Highlight
 > 

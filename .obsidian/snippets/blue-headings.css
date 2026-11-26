@@ -1,0 +1,18 @@
+/* Blue heading scale (replaces Minimal's red/orange/yellow "Colorful headings").
+   H1 is the deepest blue; each level steps clearly lighter. */
+body.colorful-headings {
+  --h1-color: #0b2a6f;
+  --h2-color: #1745a8;
+  --h3-color: #2764dd;
+  --h4-color: #4f8ae8;
+  --h5-color: #7eaaf0;
+  --h6-color: #a9c6f5;
+}
+body.theme-dark.colorful-headings {
+  --h1-color: #1d4ed8;
+  --h2-color: #2f6df0;
+  --h3-color: #5b93f7;
+  --h4-color: #8cb5fa;
+  --h5-color: #b8d1fc;
+  --h6-color: #dbe7fe;
+}

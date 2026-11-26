@@ -17,7 +17,7 @@ $$
 \frac{d\ln T}{d \ln p} = \frac{R_{u}+\frac{L\xi{}}{T}}{c_{p}+\frac{L^{2}\xi{}}{R_{u}T^{2}}}
 $$
 - here we define $\xi{}=p_{\text{sat}}/p_{d}{}$ is mixing ratio of the condensible gas 
-	- ie ratio of saturation vapour pressure to the partial pressure of the dry gas
+	- i.e. ratio of saturation vapour pressure to the partial pressure of the dry gas
 - $L{}$ and $c_{p}{}$ are written per mole in this equation
 
 ## Discussion

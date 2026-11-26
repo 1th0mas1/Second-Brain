@@ -21,7 +21,7 @@ up: [[Atmospheres and Oceans.base]]
 $$
 f\pi{}R_{p}^{2}\epsilon{}\sigma{}T_{\text{eq}}^{4}= (1-\alpha{})F_{\text{inc}}\pi{}R_{p}^{2}
 $$
-- here $R_{p}{}$ is radius of planet, $f{}$ is a redistribution factor across planet ($f=4{}$ for full redistribution across sphere, $f=1{}$ for no redistribution), $\epsilon{}{}$ is emissivity, $\alpha{}{}$ is albedo, $F_{\text{inc}}{}$ is incoming stellar flux
+- here $R_{p}{}$ is radius of planet, $f{}$ is a redistribution factor across planet ($f=4{}$ for full redistribution across sphere, $f=1{}$ for no redistribution), $\epsilon{}{}$ is emissivity, $\alpha{}{}$ is   $F_{\text{inc}}{}$ is incoming stellar flux
 $$
 T_{\text{eq}} = \left[ \frac{(1-\alpha{})F_{\text{inc}}}{f\epsilon{}\sigma{}} \right] ^{1/4}
 $$

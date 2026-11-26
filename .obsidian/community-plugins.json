@@ -18,7 +18,6 @@
   "embedded-omnisearch",
   "contribution-graph",
   "obsidian-admonition",
-  "cm-typewriter-scroll-obsidian",
   "pexels-banner",
   "force-read-mode",
   "file-cleaner-redux",
@@ -26,7 +25,10 @@
   "quickadd",
   "ink",
   "obsidian-toggle-list",
-  "obsidian-latex-suite",
   "obsidian-git",
-  "obsidian-autocorrect"
+  "obsidian-autocorrect",
+  "todoist-sync-plugin",
+  "typewriter-mode",
+  "new-tab-default-page",
+  "obsidian-latex-suite"
 ]
